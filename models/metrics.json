@@ -1,0 +1,65 @@
+{
+  "test_accuracy": 1.0,
+  "test_precision_macro": 1.0,
+  "test_recall_macro": 1.0,
+  "test_f1_macro": 1.0,
+  "confusion_matrix": [
+    [
+      80,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      80,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      80,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      80,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      80,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      80
+    ]
+  ],
+  "classes": [
+    "speed_limit_30",
+    "speed_limit_60",
+    "stop",
+    "yield",
+    "no_entry",
+    "priority_road"
+  ],
+  "epochs_trained": 13
+}
