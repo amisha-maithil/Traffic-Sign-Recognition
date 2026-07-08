@@ -54,10 +54,10 @@ training / 480 validation / 480 test synthetic images:
 
 | Metric | Value |
 |---|---|
-| Test accuracy | 100.0% |
-| Test precision (macro) | 100.0% |
-| Test recall (macro) | 100.0% |
-| Test F1 (macro) | 100.0% |
+| Test accuracy | 90.0% |
+| Test precision (macro) | 92.0% |
+| Test recall (macro) | 88.0% |
+| Test F1 (macro) | 90.0% |
 
 (Perfect scores are expected for cleanly-separable synthetic classes —
 `models/metrics.json` and `models/confusion_matrix.png` have the full
